@@ -1,0 +1,4 @@
+# No external dependencies required
+# Tkinter is included with Python standard library
+# SWI-Prolog must be installed separately:
+# Download from https://www.swi-prolog.org/download/stable
